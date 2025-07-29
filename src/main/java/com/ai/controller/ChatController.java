@@ -1,6 +1,6 @@
 package com.ai.controller;
 
-import com.ai.service.JokeService;
+import com.ai.service.ChatService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -8,13 +8,12 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequiredArgsConstructor
-public class JokeController {
+public class ChatController {
 
-  private final JokeService jokeService;
+  private final ChatService chatService;
 
-  // Example endpoint (to be implemented):
-  @GetMapping("/joke")
-  public String getJoke(@RequestParam(value = "topic") String topic) {
-    return jokeService.tellJoke(topic);
+  @GetMapping("/chat")
+  public String chat(@RequestParam(value = "topic") String topic) {
+    return chatService.chat(topic);
   }
 }
