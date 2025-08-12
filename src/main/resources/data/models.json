@@ -1,0 +1,12 @@
+[
+  { "name": "o4", "provider": "OpenAI" },
+  { "name": "o4-mini", "provider": "OpenAI" },
+  { "name": "GPT-4o", "provider": "OpenAI" },
+  { "name": "Claude 3.5 Sonnet", "provider": "Anthropic" },
+  { "name": "Claude 3.5 Haiku", "provider": "Anthropic" },
+  { "name": "Gemini 1.5 Pro", "provider": "Google" },
+  { "name": "Gemini 1.5 Flash", "provider": "Google" },
+  { "name": "Llama 3.1 405B Instruct", "provider": "Meta" },
+  { "name": "Mistral Large 2", "provider": "Mistral AI" },
+  { "name": "Grok-2", "provider": "xAI" }
+]

@@ -1,0 +1,22 @@
+package com.ai.service;
+
+import com.ai.model.Models;
+import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor;
+import org.springframework.ai.vectorstore.VectorStore;
+import org.springframework.stereotype.Service;
+
+@Service
+public class RagService {
+
+  private final ChatClient chatClient;
+
+  public RagService(ChatClient.Builder builder, VectorStore vectorStore) {
+    this.chatClient = builder.defaultAdvisors(new QuestionAnswerAdvisor(vectorStore)).build();
+  }
+
+  public Models rag(String msg) {
+
+    return chatClient.prompt().user(msg).call().entity(Models.class);
+  }
+}
