@@ -1,6 +1,6 @@
 package com.ai.controller;
 
-import com.ai.service.ChatService;
+import com.ai.service.ToolsService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -8,12 +8,12 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequiredArgsConstructor
-public class ChatController {
+public class ToolsController {
 
-  private final ChatService chatService;
+  private final ToolsService toolsService;
 
-  @GetMapping("/chat")
-  public String chat(@RequestParam(value = "topic") String topic) {
-    return chatService.chat(topic);
+  @GetMapping("/tools")
+  public String tools(@RequestParam String command) {
+    return toolsService.tools(command);
   }
 }
