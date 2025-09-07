@@ -1,0 +1,312 @@
+[
+    {
+        "id": "a3f1c2e4-9b7d-4e2a-8c1b-1f2e3d4c5b6a",
+        "name": "Mathematics",
+        "description": "Study of numbers, quantities, and shapes.",
+        "teacher": {
+            "id": "f1a2b3c4-5d6e-7f8a-9b0c-1d2e3f4a5b6c",
+            "name": "Alice Johnson"
+        },
+        "students": [
+            {
+                "id": "a3e1c2e4-9b7d-4e2a-8c1b-1f2e3d4c5b6a",
+                "name": "John Doe"
+            },
+            {
+                "id": "b4f2d3e5-8c7a-4b2c-9d1e-2f3a4b5c6d7e",
+                "name": "Jane Smith"
+            },
+            {
+                "id": "c5a6b7c8-1d2e-4f3a-9b0c-1d2e3f4a5b6c",
+                "name": "Liam Young"
+            },
+            {
+                "id": "d6b7c8d9-2e3f-4a5b-8c9d-0e1f2a3b4c5d",
+                "name": "Lucas Turner"
+            },
+            {
+                "id": "e7c8d9e0-3f4a-5b6c-9d0e-1f2a3b4c5d6e",
+                "name": "Mason Reed"
+            }
+        ]
+    },
+    {
+        "id": "b2e4d5c6-8a9b-4c3d-9e2f-3d4c5b6a7f8e",
+        "name": "Physics",
+        "description": "Study of matter, energy, and the fundamental forces of nature.",
+        "teacher": {
+            "id": "f2b3c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+            "name": "Robert Brown"
+        },
+        "students": [
+            {
+                "id": "f8d9e0f1-4a5b-6c7d-0e1f-2a3b4c5d6e7f",
+                "name": "Emily Davis"
+            },
+            {
+                "id": "a9e0f1a2-5b6c-7d8e-1f2a-3b4c5d6e7f8a",
+                "name": "Michael Wilson"
+            },
+            {
+                "id": "a1c2e3f4-5b6d-7a8c-9e0f-1b2d3c4e5f6a",
+                "name": "John Doe"
+            },
+            {
+                "id": "b0f1a2b3-6c7d-8e9f-2a3b-4c5d6e7f8a9b",
+                "name": "Mia King"
+            },
+            {
+                "id": "c1f2a3b4-7d8e-9f0a-3b4c-5d6e7f8a9b0c",
+                "name": "Jack Murphy"
+            }
+        ]
+    },
+    {
+        "id": "c4d5e6f7-1a2b-4c5d-8e9f-0a1b2c3d4e5f",
+        "name": "Chemistry",
+        "description": "Study of substances, their properties, and reactions.",
+        "teacher": {
+            "id": "f3c4d5e6-7f8a-9b0c-1d2e-3f4a5b6c7d8e",
+            "name": "Susan Lee"
+        },
+        "students": [
+            {
+                "id": "d2a3b4c5-8e9f-0a1b-4c5d-6e7f8a9b0c1d",
+                "name": "Chris Martin"
+            },
+            {
+                "id": "e3b4c5d6-9f0a-1b2c-5d6e-7f8a9b0c1d2e",
+                "name": "Olivia Taylor"
+            },
+            {
+                "id": "a2b3c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+                "name": "Jane Smith"
+            },
+            {
+                "id": "f4c5d6e7-0a1b-2c3d-6e7f-8a9b0c1d2e3f",
+                "name": "Grace Hall"
+            },
+            {
+                "id": "a5d6e7f8-1b2c-3d4e-7f8a-9b0c1d2e3f4a",
+                "name": "Chloe Ward"
+            }
+        ]
+    },
+    {
+        "id": "d5e6f7a8-2b3c-4d5e-9f0a-1b2c3d4e5f6a",
+        "name": "Biology",
+        "description": "Study of living organisms and life processes.",
+        "teacher": {
+            "id": "f4d5e6f7-8a9b-0c1d-2e3f-4a5b6c7d8e9f",
+            "name": "David Clark"
+        },
+        "students": [
+            {
+                "id": "b6e7f8a9-2c3d-4e5f-8a9b-0c1d2e3f4a5b",
+                "name": "Sophia Harris"
+            },
+            {
+                "id": "c7f8a9b0-3d4e-5f6a-9b0c-1d2e3f4a5b6c",
+                "name": "James Lewis"
+            },
+            {
+                "id": "b2c4d6e8-1f3a-5b7c-9d0e-2a4c6e8f0b1d",
+                "name": "Emily Davis"
+            },
+            {
+                "id": "d8a9b0c1-4e5f-6a7b-0c1d-2e3f4a5b6c7d",
+                "name": "Zoe Baker"
+            },
+            {
+                "id": "e9b0c1d2-5f6a-7b8c-1d2e-3f4a5b6c7d8e",
+                "name": "Ava Cooper"
+            }
+        ]
+    },
+    {
+        "id": "e6f7a8b9-3c4d-5e6f-0a1b-2c3d4e5f6a7b",
+        "name": "Computer Science",
+        "description": "Study of computation, algorithms, and information systems.",
+        "teacher": {
+            "id": "f1a2b3c4-5d6e-7f8a-9b0c-1d2e3f4a5b6c",
+            "name": "Alice Johnson"
+        },
+        "students": [
+            {
+                "id": "e1f2a3b4-5c6d-7e8f-9a0b-1c2d3e4f5a6b",
+                "name": "Liam Young"
+            },
+            {
+                "id": "e2f3a4b5-6c7d-8e9f-0a1b-2c3d4e5f6a7b",
+                "name": "Mia King"
+            },
+            {
+                "id": "c1d2e3f4-5a6b-7c8d-9e0f-1a2b3c4d5e6f",
+                "name": "Chris Martin"
+            },
+            {
+                "id": "f0c1d2e3-6a7b-8c9d-2e3f-4a5b6c7d8e9f",
+                "name": "Henry Carter"
+            },
+            {
+                "id": "a3b4c5d6-7e8f-9a0b-1c2d-3e4f5a6b7c8d",
+                "name": "Lucas Turner"
+            }
+        ]
+    },
+    {
+        "id": "f7a8b9c0-4d5e-6f7a-1b2c-3d4e5f6a7b8c",
+        "name": "History",
+        "description": "Study of past events and human societies.",
+        "teacher": {
+            "id": "f6a7b8c9-0d1e-2f3a-4b5c-6d7e8f9a0b1c",
+            "name": "Paul Adams"
+        },
+        "students": [
+            {
+                "id": "a1b2c3d4-7e8f-9a0b-2c3d-4e5f6a7b8c9d",
+                "name": "Ella Scott"
+            },
+            {
+                "id": "b2c3d4e5-8f9a-0b1c-3d4e-5f6a7b8c9d0e",
+                "name": "Noah Evans"
+            },
+            {
+                "id": "d3e4f5a6-7b8c-9d0e-1f2a-3b4c5d6e7f8a",
+                "name": "Sophia Harris"
+            },
+            {
+                "id": "a2b4c6d8-1e3f-5a7b-9c0d-2e4f6a8b0c2d",
+                "name": "Jane Smith"
+            },
+            {
+                "id": "3f2a9c7e-1b34-4d6a-8e29-5c1f0a3b7d62",
+                "name": "Jack Murphy"
+            }
+        ]
+    },
+    {
+        "id": "a8b9c0d1-5e6f-7a8b-2c3d-4e5f6a7b8c9d",
+        "name": "Geography",
+        "description": "Study of Earth's landscapes, environments, and places.",
+        "teacher": {
+            "id": "f7b8c9d0-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+            "name": "Linda Moore"
+        },
+        "students": [
+            {
+                "id": "a3b4c5d6-7e8f-9a0b-1c2d-3e4f5a6b7c8d",
+                "name": "Lucas Turner"
+            },
+            {
+                "id": "b4c5d6e7-8f9a-0b1c-2d3e-4f5a6b7c8d9e",
+                "name": "Grace Hall"
+            },
+            {
+                "id": "e2f3a4b5-6c7d-8e9f-0a1b-2c3d4e5f6a7b",
+                "name": "Mia King"
+            },
+            {
+                "id": "a5b6c7d8-9e0f-1a2b-3c4d-5e6f7a8b9c0d",
+                "name": "Zoe Baker"
+            },
+            {
+                "id": "b5c6d7e8-0f1a-2b3c-4d5e-6f7a8b9c0d1e",
+                "name": "Ella Scott"
+            }
+        ]
+    },
+    {
+        "id": "b9c0d1e2-6f7a-8b9c-3d4e-5f6a7b8c9d0e",
+        "name": "Art",
+        "description": "Study of visual, performing, and creative arts.",
+        "teacher": {
+            "id": "f3c4d5e6-7f8a-9b0c-1d2e-3f4a5b6c7d8e",
+            "name": "Susan Lee"
+        },
+        "students": [
+            {
+                "id": "a5b6c7d8-9e0f-1a2b-3c4d-5e6f7a8b9c0d",
+                "name": "Zoe Baker"
+            },
+            {
+                "id": "b6c7d8e9-0f1a-2b3c-4d5e-6f7a8b9c0d1e",
+                "name": "Henry Carter"
+            },
+            {
+                "id": "c2d3e4f5-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+                "name": "Olivia Taylor"
+            },
+            {
+                "id": "d7e8f9a0-1b2c-3d4e-5f6a-7b8c9d0e1f2a",
+                "name": "Chloe Ward"
+            },
+            {
+                "id": "b5c6d7e8-0f1a-2b3c-4d5e-6f7a8b9c0d1e",
+                "name": "Noah Evans"
+            }
+        ]
+    },
+    {
+        "id": "c0d1e2f3-7a8b-9c0d-4e5f-6a7b8c9d0e1f",
+        "name": "Music",
+        "description": "Study of sound, rhythm, and musical composition.",
+        "teacher": {
+            "id": "f9d0e1f2-3a4b-5c6d-7e8f-9a0b1c2d3e4f",
+            "name": "Rachel Green"
+        },
+        "students": [
+            {
+                "id": "f1a2b3c4-5d6e-7f8a-9b0c-1d2e3f4a5b6c",
+                "name": "Jack Murphy"
+            },
+            {
+                "id": "f2b3c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+                "name": "Ava Cooper"
+            },
+            {
+                "id": "b2c3d4e5-6f7a-8b9c-1d2e-3f4a5b6c7d8e",
+                "name": "Michael Wilson"
+            },
+            {
+                "id": "b4c5d6e7-8f9a-0b1c-2d3e-4f5a6b7c8d9e",
+                "name": "Grace Hall"
+            },
+            {
+                "id": "e1f2a3b4-5c6d-7e8f-9a0b-1c2d3e4f5a6b",
+                "name": "Liam Young"
+            }
+        ]
+    },
+    {
+        "id": "d1e2f3a4-8b9c-0d1e-5f6a-7b8c9d0e1f2a",
+        "name": "Physical Education",
+        "description": "Study of physical fitness, sports, and health.",
+        "teacher": {
+            "id": "f2b3c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+            "name": "Robert Brown"
+        },
+        "students": [
+            {
+                "id": "f3a4b5c6-7d8e-9f0a-1b2c-3d4e5f6a7b8c",
+                "name": "Mason Reed"
+            },
+            {
+                "id": "f4b5c6d7-8e9f-0a1b-2c3d-4e5f6a7b8c9d",
+                "name": "Chloe Ward"
+            },
+            {
+                "id": "d2e3f4a5-7b8c-9d0e-1f2a-3b4c5d6e7f8a",
+                "name": "James Lewis"
+            },
+            {
+                "id": "b6c7d8e9-0f1a-2b3c-4d5e-6f7a8b9c0d1e",
+                "name": "Henry Carter"
+            },
+            {
+                "id": "b2c4d6e8-1f3a-5b7c-9d0e-2a4c6e8f0b1d",
+                "name": "Emily Davis"
+            }
+        ]
+    }
+]
