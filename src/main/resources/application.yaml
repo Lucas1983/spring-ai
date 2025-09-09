@@ -1,15 +1,29 @@
 spring:
-  application:
-    name=: spring-ai
-  main:
-    web-application-type: none
-    banner-mode: off
   ai:
     mcp:
       server:
-        stdio: true
-        name: spring-ai-mcp
-        version: 0.0.1
+        enabled: true
+        name: classes-server
+        version: 1.0.0
+        type: SYNC
+        instructions: "This server provides classes tools"
+        capabilities:
+          resource: true
+          tool: true
+          prompt: false
+          completion: false
+
+server:
+  port: 8085
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
 logging:
   level:
-    root: OFF
+    org.springframework.ai.mcp: DEBUG
+    io.modelcontextprotocol: DEBUG
+    root: INFO
